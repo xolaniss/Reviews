@@ -1,0 +1,50 @@
+---
+title: "Review: Consumer versus Producer Expectations in Predicting Stock Prices: Evidence from Pakistan Using Machine Learning-Based Neural Granger Causality"
+format: docx
+editor: source
+bibliography: references.bib
+---
+
+# Summary
+
+Thank you for the opportunity to review this paper. The study looks at whether consumer and producer confidence measures help predict stock prices in Pakistan using a neural Granger causality approach, which is an interesting and timely question. I think the topic has real promise, but the manuscript needs some work before it is ready, particularly around framing the contribution, clarifying the methodology, and tightening up the writing. My comments below are meant to help get the paper there.
+
+# Major Comments
+
+**1. Introduction and literature review need to be separated.**
+Right now the introduction reads much more like a literature review than an introduction. Because of this, it's hard to find the actual essence of the study early on. I'd recommend splitting this into a proper introduction (motivation, research question, and a clear statement of contribution) followed by a separate literature review section. Relatedly, the argument for *why* this relationship should exist — and how that differs from what prior studies have found — isn't clear yet. This needs to be synthesized more carefully so the reader understands what gap the paper is filling.
+
+**2. Confidence versus expectations terminology.**
+In general usage, "expectations" and "confidence" are not interchangeable terms. Expectations typically refer to something like inflation expectations, while confidence indices measure something a bit different. Given the title currently uses "expectations," I'd ask the author to reconsider whether the title and text should instead refer to "confidence," since that seems to be what the paper is actually about.
+
+**3. Unclear role of inflation.**
+There are several references to inflation throughout the document, but I don't understand what inflation has to do with this paper's research question. Please either clarify why inflation is relevant here or remove these references if they aren't essential to the argument.
+
+**4. Contribution claim doesn't match the methodology.**
+The paper mentions contributing to the "dynamic literature," but the methodology as described is actually static — it can tell you the strength of a Granger causal relationship, but not how that relationship evolves over time. If a dynamic/time-varying contribution is intended, I'd point the author to @lu2014time as a relevant example of a time-varying Granger causality approach. Otherwise, I'd suggest either refining the methodology to actually capture time variation, or adjusting the stated aim of the paper so it matches what the current method can deliver.
+
+**5. Data frequency conversion needs explanation.**
+It isn't clear how the stock market data was converted to a bi-monthly frequency, or what effect that conversion has on the sample size and, in turn, the results. Please walk the reader through this step and discuss any implications for the analysis.
+
+**6. Methodology section (page 10) needs clarification.**
+The methodology explanations on page 10 are difficult to follow as written. I'd encourage the author to revise this section with a clearer, more step-by-step explanation.
+
+**7. Diffusion index versus actual confidence data.**
+The paper uses a diffusion index rather than the actual confidence data. What are the implications of this choice? This seems worth discussing explicitly, since it could affect how the results should be interpreted.
+
+**8. BDS test model not specified.**
+Which model are the BDS tests based on — is it the VAR? Please clarify this in the text.
+
+**9. Conclusion reads like a discussion.**
+The conclusion currently reads more like a discussion of results than a conclusion. I'd encourage the author to more carefully draw out what readers can actually take away from this study — the broader implications and contribution — rather than restating the findings.
+
+# Minor Comments
+
+- There are grammar issues throughout the document, especially around spacing. A careful proofreading pass would help a lot here.
+
+# Recommendation
+
+Major revisions. The core idea is worth pursuing, but the paper needs a clearer articulation of its contribution, a methodology that matches its stated aims (or a restatement of those aims), and a thorough editing pass.
+
+# References
+

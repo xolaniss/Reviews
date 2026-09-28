@@ -1,0 +1,82 @@
+---
+title: "Review: A Review of South Africa's Capital Account — Resident Institutional Investor Flows Over Time"
+format: docx
+editor: visual
+---
+
+## Summary for the Editor
+
+This brief offers a helpful and timely look at South Africa's capital account liberalisation through the lens of resident institutional investor flows. The topic is important and the data are genuinely interesting. The main concerns that I'd suggest addressing before publication relate to a few figures that don't yet fully support the surrounding narrative, an incomplete sentence with an associated analytical tension, and a conclusion that would benefit from a stronger forward-looking close. None of these are insurmountable — the core contribution is sound.
+
+## Overall Assessment
+
+This is a welcome contribution to the literature on South Africa's capital account liberalisation. The brief tackles a topic that is both policy-relevant and under-studied, and it contains some substantive insights — particularly on the evolution of institutional investor balance sheets. The suggestions below are aimed at helping the work land with the impact it deserves, by sharpening the framing, tightening the narrative, and making the figures easier to read.
+
+## Major Comments
+
+**1. Framing: policy brief or working paper?**
+
+The title reads "Policy Brief", but the text refers to the document as a "paper" in several places. It would help to settle on one framing and use it consistently — this matters for how readers approach the work and what they expect from it.
+
+**2. Key terms are not defined**
+
+"Institutional investors" — the central subject of the brief — is never formally defined. Clarifying early on exactly which entities are included (pension funds, insurers, collective investment schemes, etc.) will help readers follow the analysis from the outset. Similarly, "loop structures" is currently only defined in a footnote; given how important the concept is to the data discussion, it deserves a definition in the main text.
+
+**3. Figure 3 does not support the surrounding discussion**
+
+The dominance of institutional investors in the stacked bar chart makes it very difficult to see how shares are actually evolving over time. Since the text is specifically discussing how those shares change, the figure as currently designed does not support that discussion — and this is worth fixing before publication. Plotting shares as lines rather than stacked bars would reveal the trends far more clearly. The reference to "varying scales" below Figure 3 also needs a clearer explanation.
+
+**4. Figure 6 has a comparison inconsistency**
+
+The second panel includes an additional "CIS" bar that is absent from the first, and the first panel's inclusion of net flows for individuals is unexplained. These inconsistencies make it hard to draw meaningful comparisons between the full-sample picture and the pandemic shock, which appears to be the main point of the figure.
+
+**5. Incomplete sentence and analytical tension above Figure 7**
+
+The paragraph above Figure 7 begins "Before the increase in and ..." — the sentence appears to be unfinished. More importantly, the claim it introduces seems difficult to reconcile with what Figure 7 shows: a swing from approximately +2% to −2% is a large movement, and it's not obvious the figure supports the statement as written. This section would benefit from a careful re-read alongside the figure.
+
+**6. The conclusion reads as a second introduction**
+
+Rather than summarising what the brief found, the conclusion largely re-justifies the work. A stronger close would reflect on the net effect of liberalisation: Has it achieved what it set out to do? What have been the observable consequences for flows? A forward-looking note on the likely direction of travel would give the brief a much more satisfying ending.
+
+## Minor Comments
+
+**Abstract**
+
+The brief's key finding on balance sheet evolution is one of the more substantive insights in the piece — it would be worth including this in the abstract so readers know upfront what they're going to learn.
+
+**Introduction**
+
+The introduction would benefit from a little more context on motivation:
+
+- What prompted the liberalisation of prudential limits (PLs) in the first place?
+- Why does it matter now to revisit these flows?
+
+These don't need to be lengthy — a sentence or two each would go a long way.
+
+**Figure 1**
+
+The data appear to go back to 2011, so it's worth explaining why the analysis is restricted to 2015–2025 (data quality decision? deliberate analytical scope?). It would also help to add a small annotation to the figure itself, since the rising limits can easily read as a *tightening* of restrictions rather than a relaxation. A brief label indicating the direction of the policy change would remove that ambiguity.
+
+**Figure 2**
+
+This figure hides most of the data in its current form. Splitting it into multiple panels — or using a secondary axis — would make the trends much easier to follow.
+
+**Figure 4**
+
+The second plot is missing a legend. There are colours in the second plot that do not appear in the first; it's worth clarifying whether the two plots are meant to share a legend or have separate ones.
+
+**Figure 8**
+
+The figure currently looks flat and understates the large increases described in the text. An additional axis or split panels would help the visual better match the narrative. The paragraph below Figure 8 draws a connection between a rotation towards foreign equities and low domestic economic growth — this causal interpretation is speculative and could plausibly run in the other direction. Framing it more cautiously, or removing the interpretive step, would strengthen the analysis. It's also worth noting that Figure 9 appears to show a strong dominance of *domestic* equities, which may be in tension with the "rotation" claim.
+
+**Figures 12–14**
+
+Using cumulative flows tends to smooth over the very dynamics that a "stress periods" analysis is meant to highlight. The series look like business-as-usual unless the reader already knows what normal flows look like. It would help to show flows in levels alongside the cumulative series, or to annotate stress episodes clearly on the charts. On the term "stress periods" itself — it is used without a definition or citation. A brief working definition, or a pointer to a source, would strengthen this section.
+
+**Section 2 title**
+
+The section is currently titled "Resident Flows", but the brief focuses specifically on institutional investor flows. A more targeted title would better reflect that.
+
+**Figure 16 and other legends**
+
+Several legends, including Figure 16, need a little formatting attention before finalisation.

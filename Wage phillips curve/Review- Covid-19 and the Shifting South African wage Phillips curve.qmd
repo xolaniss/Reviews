@@ -1,0 +1,58 @@
+---
+title: "Review: Covid-19 and the Shifting South African Wage Phillips Curve"
+format: docx
+editor: source
+---
+
+# Summary
+
+Thank you for the chance to review this paper. It tackles an interesting and topical question — how the wage Phillips curve behaved in South Africa around Covid-19 — and there's clearly a lot of careful work behind the empirical analysis. My main concerns are around framing (what exactly the paper is claiming about "slack" and about Covid as a shock), some conceptual clarifications needed early on, and a number of questions about specific methodological choices in the estimation. I've grouped my comments below by theme, and I hope they're helpful in strengthening the paper.
+
+# Framing and Title
+
+- The title raises an implicit question worth resolving: is this paper specifically about how the wage Phillips curve shifted *in response to Covid*, or is it a case study of a more general phenomenon — that the curve shifts in response to various shocks, with Covid as the example here? If it's the latter, I'd suggest the title lean more into "shifting" as the central theme, positioning this as one chapter in a broader "shifting Phillips curve" story.
+- Related to this: the economic manifestation of Covid-19 is often referred to as the "Covid crisis," since its effects extended well beyond the period of the disease itself. I think "Covid crisis" is the more accurate term, and this could be reflected in the title as well.
+
+# Conceptual Framework
+
+- The concept of economic slack is explained well, but at a general level it's conceptually challenging to reconcile "slack" with the Covid crisis, since that crisis was fundamentally a supply shock. I'd encourage you to address this tension directly so you don't lose readers who are thinking along these lines.
+- In paragraph 2 on page 2: does unemployment not play a role in these dynamics? Does unemployment equate to slack in your framework, or is it something distinct?
+- Similarly, how does thinking of slack as demand pressure in the economy reconcile with slack in the labour market specifically? This distinction could use some clarification.
+
+# Literature Review
+
+- I'd suggest separating the conceptual framework from the literature review — right now they read as one section, and disentangling them would help the reader follow each thread more easily.
+- I understand that little research exists on this topic in South Africa, but the review of that limited literature doesn't make explicit what you're taking from these studies (if anything). If there isn't much to draw from them, the section could be shortened accordingly.
+
+# Data and Figures
+
+- Figure 1 feels like it belongs to a different section — it reads as a standalone data exposition rather than part of the argument being built up to that point.
+- Looking closely at Figure 1, the extreme growth in wages despite economic slack doesn't appear to be isolated to the Covid period — was something similar visible after the GFC, or after the dot-com/Asian crisis? This ties back to my earlier point about needing to clarify what's specific to Covid versus what's a more general phenomenon.
+- Figure 2 feels a bit arbitrary in its choice of windows — why 10 years, then 2, then 3?
+
+# Methodology and Results
+
+- Was unemployment especially different under Covid compared to other episodes? I'm not fully convinced of this, and it matters since it seems central to your hypothesis.
+- I'm not sure why $\beta_2$ is assumed to be structurally negative — could you clarify the reasoning?
+- Is the one-year-ahead inflation expectations measure the only one significant in wage formation, or were others tested?
+- The first paragraph under Section 4.2 seems to suggest uncertainty about whether the wage Phillips curve exists at all. This wasn't clear earlier in the paper's argument — the title implies it does exist and that you're examining specific aspects of it. Please clarify your stance.
+- I'm struggling to see the relevance of Section 4.3 to answering the central research question.
+- What method are you using for the decomposition in Section 4.4?
+- Isn't the list under Section 5.1 essentially a repetition of Equation 3? I'm not sure it's necessary — though I also didn't see the role of labour productivity reflected in Equation 3, which seems like a gap.
+- Why run employment growth and unemployment separately when they are, by definition, near-inverses of one another?
+- What is the role of general (price) expectations in the model?
+- It would be helpful to see specifications without the "controls" — wage inertia, labour productivity, etc. The high R-squared values suggest these might be playing a disproportionate role in the fit, and it would strengthen the paper to see the results without them.
+- Are different expectations measures being used across the columns of Table 4? They appear to be labelled differently, and it would help to clarify this.
+- In Table 5, what is the interpretation of the second test?
+
+# Minor Comments
+
+- The abstract is quite long and could be tightened into a more compact style.
+- Footnotes are usually placed at the end of sentences.
+- There's a typo in the first line under Section 3.2.
+- The numbering of the regressions in Table 4 is a bit confusing and could be clarified.
+- Please add Section 5.2.2 on page 21.
+
+# Recommendation
+
+Major revisions. The empirical work looks substantive, but the paper would benefit from a clearer conceptual framing up front (particularly around slack, Covid as a shock, and what "shifting" means here), tighter organization of the literature and data sections, and clarification on several of the methodological choices noted above.
