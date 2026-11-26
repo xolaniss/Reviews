@@ -1,0 +1,46 @@
+---
+title: "Review: The Dual Role of Guanxi in SME Lending: Soft Information Benefits and Rent Extraction in China's Relationship Banking"
+subtitle: "Research in International Business and Finance, Manuscript RIBAF-D-26-03244"
+format: docx
+editor: source
+bibliography: references.bib
+---
+
+# Summary
+
+Thank you for the opportunity to review this paper. It examines an interesting and relevant question: how Chinese SMEs invest in relationships with banks, and how that spending relates to credit access and loan contracting. This practice and its consequences are not well known outside China, so I think the contribution is worthwhile. I also found the results thought-provoking, particularly the suggestion of lock-in effects, which feels very relevant given the growing prominence of digital financial services.
+
+My main suggestion is that the paper would benefit from a clearer discussion of the empirical methods. A more careful explanation and derivation of each approach used would make the results easier to follow and, I think, more credible. My detailed comments are below, and I hope they are useful in strengthening the paper.
+
+# Major Comments
+
+**1. Framing**
+
+- The motivation implicitly assumes that relationship building is the main way banks can learn about SMEs. There is clearly a role for other approaches, such as big-data mining and alternative data sources, which are increasingly used to screen borrowers. How would the presence of these tools change the practice, and the interpretation of your findings? A short discussion of how guanxi interacts with, or is substituted by, these technologies would strengthen the framing and also link nicely to the lock-in and digital finance point above.
+
+**2. Identification**
+
+- How do you distinguish a small firm from a medium one, given that regional economies in China differ so much in size? A single size threshold could classify very similar firms differently across regions, which might bias the results to some extent. Could you explain the classification used and show that the results hold under alternative definitions, for example region-specific or relative size measures?
+
+**3. Measurement**
+
+- The survey data appear to be more than ten years old. Is it possible that what the survey measures, including the nature and role of gifts, hospitality and entertainment spending, has changed since then? This is particularly relevant given changes in anti-corruption campaigns and in the banking and digital finance landscape. Please discuss how comfortable you are that the findings speak to current practice, and be upfront about this as a limitation.
+
+**4. Empirical specification and robustness**
+
+- The paper suggests that the conditional mixed-process (CMP) methodology is suited to a non-linear setting, but I could not find evidence that the relationship is actually non-linear. Some supporting evidence, such as functional form tests or comparison with linear specifications, would help justify this choice.
+- The probit approach is relied on throughout but is not discussed or derived. A brief presentation of the model and its assumptions would help readers follow the analysis.
+- Similarly, the CMP approach receives little discussion or derivation. Since it is central to the results, I would encourage a clear step-by-step explanation, including how the equations are linked, how identification is achieved, and what the key assumptions are.
+- I did not see any testing that the proxies actually capture the phenomena they are intended to measure. Some validation, even if indirect, would give readers more confidence in the results.
+
+**5. Interpretation of results**
+
+- In Table 2, it is not clear why the mean and median are so far apart for some variables. This suggests skewness or outliers. Could you comment on this and say whether it affects the estimation, for example through winsorising, log transformations or other treatment?
+
+# Minor Comments
+
+- The paper would benefit from a careful edit for language and clarity.
+
+# Recommendation
+
+Minor to moderate revisions. The study makes a worthwhile contribution to the literature. With a clearer account of the methodology and some additional robustness and validation work, I think it will be considerably stronger.

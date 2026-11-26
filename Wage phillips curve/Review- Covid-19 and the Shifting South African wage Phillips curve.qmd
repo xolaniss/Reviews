@@ -55,4 +55,4 @@ Thank you for the chance to review this paper. It tackles an interesting and top
 
 # Recommendation
 
-Major revisions. The empirical work looks substantive, but the paper would benefit from a clearer conceptual framing up front (particularly around slack, Covid as a shock, and what "shifting" means here), tighter organization of the literature and data sections, and clarification on several of the methodological choices noted above.
+The empirical work looks substantive, but the paper would benefit from a clearer conceptual framing up front (particularly around slack, Covid as a shock, and what "shifting" means here), tighter organization of the literature and data sections, and clarification on several of the methodological choices noted above.
