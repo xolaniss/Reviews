@@ -1,0 +1,49 @@
+---
+title: "Review of Options for Funding FX Reserves at the SARB"
+subtitle: "SARB Economic Note"
+format: docx
+editor: source
+---
+
+# Summary
+
+Thank you for the opportunity to review this note. It is an interesting discussion starter that brings several underlying issues to the fore, and it gets the reader to think more critically about FX reserves. My main concern is that the note describes options from the literature rather than evaluating options for the SARB, so the framing, title and conclusion could be brought in line with what the note actually does. My comments are grouped below, and I hope they are helpful.
+
+# Major Comments
+
+**1. Title and scope**
+
+- The title promises more than the note delivers. The note does not deliver options for funding. It describes them in a general context, but nothing is tested and nothing is proved. I would suggest a title such as "Options for Funding FX Reserves at the SARB, a Literature Review".
+- The conclusion confirms this point. The authors describe options based on the literature rather than evaluating them. Otherwise the conclusion would need to say which options are best for the SARB.
+- Section 5 has a similar issue. Since nothing is tested or evaluated in the South African context, these may be better described as possible policy options rather than policy options.
+
+**2. From the literature to the SARB**
+
+- A distinction needs to be made between general options highlighted in the literature and what is appropriate for the SARB. If the literature says A, that does not mean the SARB should do A, yet the note sometimes reads that way.
+- I struggled to see which options are actually open to the SARB. The discussion reads as though all of them are available, but the legislative framework may or may not impose limits. The note is silent on this and it would help to address it directly.
+- If private funding was always an option, what has constrained its use up to now? The note does not say.
+- The heading of Section 2, "Balance sheet options for funding FX reserves", is a little misleading. The section covers what is prominent in the literature. It is not the full set of possible options, and it is not based on the South African case. Please make this clear in the section.
+- The term public finance usually means government finances in the South African context. It would help to clarify what it means in this specific case.
+
+**3. International analysis**
+
+- I am not sure what motivates the international comparison. Is the point that South Africa has lower reserves and is therefore in need of funding? Is it that South Africa is different, and that is why reserves are low? Or is it that South Africa is different in general, and if so, why does that matter and should it look like other emerging and developing economies? Clarifying the motivation would make the section much easier to follow.
+
+**4. Testing the claims in the note**
+
+- Some claims could be tested. For example, the statement that as public funding is further reduced the SARB must either raise substitute funding from the private sector or sell off FX reserves can be checked. Enough time has passed since the GFECRA payout to see what has actually happened, and I would encourage the authors to look at the evidence.
+- In Section 5.2 there is a big leap from market and financial condition disruptions to negative macroeconomic effects. The link is implicit, and there is evidence suggesting the opposite. These two are not connected by definition, and financial effects are not necessarily real effects. Care is needed here.
+- The scenario analysis currently sits outside the main text. I think it belongs in the main text, because it is the only section that actually tries to assess the options.
+
+# Minor Comments
+
+- The second point in the summary is a bit long. It reads like an abstract rather than a key highlight of the note.
+- The word currently has little meaning for financial data, since the numbers change often. A date or a trend would be more informative.
+- Table 1 contains a stray element from a paste menu that needs to be removed.
+- Figure 1 appears twice under Section 4.
+- Table 2 should be a trend analysis, in line with the accompanying text.
+- Why not use the latest balance sheet data?
+
+# Recommendation
+
+Major revisions. The note is a useful starting point for discussion. It would be stronger with a title and conclusion that match its descriptive nature, a clearer link between the literature and the SARB's legal and practical setting, and some testing of the claims that can be checked against the data.
